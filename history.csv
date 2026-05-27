@@ -1,0 +1,7 @@
+timestamp,message,prediction,spam_probability,risk_label,suspicious_words
+2026-05-27 14:33:47,You have received an Reward,Spam,93.92,High Risk,reward
+2026-05-27 14:38:16,"Hey, are we still meeting for lunch at 1 PM today",Ham,0.04,Low Risk,
+2026-05-27 14:38:50,"I will kill youuu
+",Ham,1.52,Low Risk,
+2026-05-27 14:49:20,"Your mobile number has been selected as the WINNER of ₹25,00,000 in the International Lucky Draw 2026 🎉",Spam,97.79,Critical Threat,"selected, winner"
+2026-05-27 14:49:48,I will kill you,Ham,1.52,Secure,
